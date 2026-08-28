@@ -1,0 +1,44 @@
+{
+  "thong_tin_bieu_mau": {
+    "so_y_te": "SỞ Y TẾ PHÚ THỌ",
+    "quoc_hieu": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+    "benh_vien": "BỆNH VIỆN ĐA KHOA TỈNH",
+    "khoa": "Khoa Nội Hô hấp, Tiêu hóa",
+    "doc_lap_tu_do_hanh_phuc": "Độc lập - Tự do - Hạnh phúc",
+    "ma_so": "52/BV2",
+    "ma_benh_an": "MR003558323",
+    "ten_phieu": "BẢN TÓM TẮT HỒ SƠ BỆNH ÁN"
+  },
+  "hanh_chinh": {
+    "ho_ten": "LÊ NGỌC KHIẾT",
+    "ngay_sinh": "21/04/1964",
+    "tuoi": 61,
+    "gioi_tinh": "Nam",
+    "dan_toc": "Kinh",
+    "dia_chi": "Khu 4,Xã Vạn Xuân,Tỉnh Phú Thọ",
+    "so_the_bhyt": "GD4252520934492",
+    "so_can_cuoc_ho_chieu_ma_dinh_danh_ca_nhan": null,
+    "vao_vien_ngay": "08/08/2025",
+    "ra_vien_ngay": "13/08/2025"
+  },
+  "chan_doan": {
+    "chan_doan_vao_vien": null,
+    "chan_doan_ra_vien": "Nhiễm khuẩn tiêu hóa ; Viêm đại tràng - Viêm dạ dày HP âm tính - Trào\nngược dạ dày thực quản"
+  },
+  "tom_tat_qua_trinh_dieu_tri": {
+    "ly_do_vao_vien": null,
+    "tom_tat_qua_trinh_benh_ly_va_dien_bien_lam_sang": "- Tiền sử: Khỏe mạnh\n- Bệnh sử: Cách vào viện khoảng 03 ngày bệnh nhân ở nhà xuất hiện đau bụng vùng thượng vị tăng dần kèm theo đi ngoài phân\nlỏng nhiều lần, sốt cao 39 độ C dùng thuốc không đỡ -> vào viện",
+    "tien_su_benh": ", ",
+    "nhung_dau_hieu_lam_sang_chinh": "Bệnh nhân tỉnh, G 15 điểm\nKhó thở nhẹ\nDa vàng nhẹ, củng mạc mắt vàng, niêm mạc hồng nhạt\nKhông phù, xuất huyết rải rác dưới da, hội chứng nhiễm trùng (+/-)\nĐau bụng vùng thượng vị và quanh rốn, đau quặn thành từng cơn vas=3-4 điểm\nĐại tiện phân lỏng nhiều lần\nTim nhịp đều rõ, phổi thông khí giảm 2 đáy\nBụng mềm không chướng, ấn tức vùng thượng vị",
+    "tom_tat_ket_qua_xet_nghiem_can_lam_sang": "Nội soi đại tràng, trực tràng gây mê (TRĨ NỘI ĐỘ I.\nVIÊM ĐẠI TRÀNG); Chụp cắt lớp vi tính tầng trên ổ bụng thường quy (gồm: chụp Cắt lớp vi tính gan-mật, tụy, lách,\ndạ dày-tá tràng.v.v.) (từ 1-32 dãy) (không thuốc cản quang) (đại tràng)\n (Hình ảnh dày thành đại tràng lên và đại tràng góc gan.\n); Nội soi tai mũi họng (Viêm họng mạn tính - HC trào ngược DD-TQ\nMào vách ngăn mũi P); Nội soi thực quản, dạ dày, tá tràng gây mê  (VIÊM DẠ DÀY.); Siêu âm ổ bung (gan mật,\ntụy, lách, thận, bàng quang)\n (Kết luận: Hình ảnh phì đại TLT, dày thành quai ruột); Siêu âm tuyến giáp\n (Kết luận: Hình ảnh nang tuyến giáp); Xét nghiệm vi khuẩn HP bằng hơi thở (Âm tính (DPM=0006))",
+    "phuong_phap_dieu_tri": "Nội khoa ",
+    "tinh_trang_ra_vien": "Đỡ, giảm",
+    "huong_dieu_tri_va_cac_che_do_tiep_theo": "Cho ra viện và điều trị tiếp theo đơn "
+  },
+  "dai_dien_don_vi": {
+    "ngay_gio": "14 giờ 35 phút ngày 13 tháng 08 năm 2025",
+    "ho_ten": "BSCKII Bùi Mạnh Cường",
+    "nguoi_ky": "Bùi Mạnh Cường",
+    "chuc_danh": "BS.CKII"
+  }
+}
