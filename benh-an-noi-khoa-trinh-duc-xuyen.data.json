@@ -1,0 +1,137 @@
+{
+  "thong_tin_bieu_mau": {
+    "ma_so": "01/BV-01",
+    "so_y_te": null,
+    "benh_vien": null,
+    "khoa": null,
+    "giuong": null,
+    "so_luu_tru": null,
+    "ma_benh_an": null,
+    "ma_bn": null,
+    "ma_y_te": null
+  },
+  "hanh_chinh": {
+    "ho_ten": null,
+    "sinh_ngay": null,
+    "tuoi": null,
+    "gioi_tinh": null,
+    "nghe_nghiep": null,
+    "dan_toc": null,
+    "ngoai_kieu": null,
+    "so_nha": null,
+    "thon_pho": null,
+    "xa_phuong": null,
+    "huyen": null,
+    "tinh_thanh_pho": null,
+    "noi_lam_viec": null,
+    "doi_tuong": null,
+    "bhyt_gia_tri_den": null,
+    "so_the_bhyt": null,
+    "ho_ten_dia_chi_nguoi_nha": null,
+    "dien_thoai": null
+  },
+  "quan_ly_nguoi_benh": {
+    "vao_vien": null,
+    "truc_tiep_vao": null,
+    "noi_gioi_thieu": null,
+    "vao_vien_do_benh_nay_lan_thu": null,
+    "vao_khoa": {
+      "khoa": null,
+      "thoi_gian": null,
+      "so_ngay_dieu_tri": null
+    },
+    "chuyen_khoa": null,
+    "chuyen_vien": null,
+    "ra_vien": null,
+    "loai_ra_vien": null,
+    "tong_so_ngay_dieu_tri": null
+  },
+  "chan_doan": {
+    "kkb_cap_cuu": null,
+    "khi_vao_khoa_dieu_tri": null,
+    "thu_thuat": null,
+    "phau_thuat": null,
+    "tai_bien": null,
+    "bien_chung": null,
+    "ra_vien_benh_chinh": null,
+    "ra_vien_benh_kem_theo": null,
+    "ra_vien_benh_kem_theo_khac": null
+  },
+  "tinh_trang_ra_vien": {
+    "ket_qua_dieu_tri": null,
+    "giai_phau_benh": null,
+    "tinh_hinh_tu_vong": null,
+    "giam_doc_benh_vien": null,
+    "truong_khoa": null
+  },
+  "benh_an": {
+    "ly_do_vao_vien": "đau ngực, đau bụng, mệt mỏi",
+    "vao_ngay_thu": "0",
+    "hoi_benh": {
+      "qua_trinh_benh_ly": "Theo lời con người bệnh (Trịnh Thị Hồng Lâm) kể lại khoảng 1 tuần nay người bệnh xuất hiện đau ngực, đau bụng, mệt\nmỏi, đại tiện phân lỏng, vào viện",
+      "tien_su_ban_than": "Tăng huyết áp, Gout",
+      "tien_su_gia_dinh": "Bình thường"
+    },
+    "kham_benh": {
+      "toan_than": "Người bệnh tỉnhDa niêm mạc kém hồngĐau tức ngựcĐau bụng thượng vịĐại tiện phân\nlỏngKhông yếu liệt",
+      "mach": "103 lần/ph",
+      "nhiet_do": "37 C",
+      "huyet_ap": "140 / 80 mmHg",
+      "nhip_tho": "22 lần/phút",
+      "can_nang": "38 kg",
+      "chieu_cao": "150 cm",
+      "bmi": "16.89 kg/m 2",
+      "cac_co_quan": {
+        "tuan_hoan": "Tim nhịp đều, thổi tâm thu vùng mỏm",
+        "ho_hap": "Phổi thông khí tốt, rale ẩm rale nổ hai bên",
+        "tieu_hoa": "Bụng chướng ấn đau thượng vị",
+        "than_tiet_nieu_sinh_duc": "Chưa phát hiện bệnh lí",
+        "than_kinh": "Chưa phát hiện bệnh lí",
+        "co_xuong_khop": "Chưa phát hiện bệnh lí",
+        "tai_mui_hong": "Chưa phát hiện bệnh lí",
+        "rang_ham_mat": "Chưa phát hiện bệnh lí",
+        "mat": null,
+        "noi_tiet_dinh_duong_va_cac_benh_ly_khac": null
+      },
+      "cac_xet_nghiem_can_lam_sang_can_lam": "Xn đã ghi",
+      "ngay_xet_nghiem": "Ngày 21 tháng 08 năm 2025",
+      "tom_tat_benh_an": "BN nam, 91 tuổi, tiền sử Tăng huyết áp, Gout.LDVV: đau ngực, đau bụng, mệt mỏiBệnh sử: Theo lời con người bệnh\n(Trịnh Thị Hồng Lâm) kể lại khoảng 1 tuần nay người bệnh xuất hiện đau ngực, đau bụng, mệt mỏi, đại tiện phân lỏng,\nvào việnTình trạng lúc vào: Người bệnh tỉnhDa niêm mạc kém hồngĐau tức ngựcĐau bụng thượng vịĐại tiện phân\nlỏngKhông yếu liệtTim đều, thổi tâm thu vùng mỏmPhổi thông khí tốt, rale ẩm rale nổ hai bênBụng chướng ấn đau\nthượng vị"
+    },
+    "chan_doan_khi_vao_khoa": {
+      "benh_chinh": "Đau ngực, đau bụng CRNN- TD viêm phổi - TD bệnh lý hệ thống",
+      "benh_kem_theo": null,
+      "phan_biet": null
+    },
+    "tien_luong": "dè dặt",
+    "huong_dieu_tri": "Nội khoa",
+    "bac_si_lam_benh_an": {
+      "ho_ten": "Bs - Trần Thị Yến Ly",
+      "nguoi_ky": "TRẦN THỊ YẾN LY",
+      "chuc_danh": "Bác sĩ"
+    }
+  },
+  "tong_ket_benh_an": {
+    "qua_trinh_benh_ly_va_dien_bien_lam_sang": null,
+    "tinh_trang_luc_vao_khoa": null,
+    "tom_tat_ket_qua_xet_nghiem_can_lam_sang": null,
+    "phuong_phap_dieu_tri": null,
+    "tinh_trang_nguoi_benh_ra_vien": null,
+    "huong_dieu_tri_va_cac_che_do_tiep_theo": null,
+    "ho_so_phim_anh": {
+      "x_quang": null,
+      "ct_scanner": null,
+      "sieu_am": null,
+      "xet_nghiem": null,
+      "khac": null,
+      "toan_bo_ho_so": null
+    },
+    "ban_giao_ho_so": {
+      "nguoi_giao_ho_so": null,
+      "nguoi_nhan_ho_so": null,
+      "bac_si_dieu_tri": null,
+      "ngay_ky": null,
+      "nguoi_ky": null,
+      "chuc_danh": null
+    }
+  }
+}
