@@ -1,0 +1,137 @@
+{
+  "thong_tin_bieu_mau": {
+    "ma_so": "01/BV-01",
+    "so_y_te": "SỞ Y TẾ PHÚ THỌ",
+    "benh_vien": "BỆNH VIỆN ĐA KHOA TỈNH",
+    "khoa": "Khoa Nội Hô hấp, Tiêu hóa",
+    "giuong": null,
+    "so_luu_tru": "64201/25",
+    "ma_benh_an": "25KNHHTH002834",
+    "ma_bn": "BN001664198",
+    "ma_y_te": null
+  },
+  "hanh_chinh": {
+    "ho_ten": "LÊ NGỌC KHIẾT",
+    "sinh_ngay": "21/04/1964",
+    "tuoi": "61 tuổi",
+    "gioi_tinh": "Nam",
+    "nghe_nghiep": "Chưa xác định",
+    "dan_toc": "Kinh",
+    "ngoai_kieu": "Việt nam",
+    "so_nha": null,
+    "thon_pho": "Khu 4",
+    "xa_phuong": "Xã Vạn Xuân",
+    "huyen": null,
+    "tinh_thanh_pho": "Tỉnh Phú Thọ",
+    "noi_lam_viec": null,
+    "doi_tuong": "BHYT",
+    "bhyt_gia_tri_den": "08 tháng 05 năm 2026",
+    "so_the_bhyt": "GD4252520934492",
+    "ho_ten_dia_chi_nguoi_nha": null,
+    "dien_thoai": null
+  },
+  "quan_ly_nguoi_benh": {
+    "vao_vien": "07 giờ 07 ph  ngày 08/08/2025",
+    "truc_tiep_vao": "Khoa điều trị",
+    "noi_gioi_thieu": "Khác",
+    "vao_vien_do_benh_nay_lan_thu": "1",
+    "vao_khoa": {
+      "khoa": "Khoa Nội Hô hấp, Tiêu hóa",
+      "thoi_gian": "10 Giờ 00 phút 08/08/2025",
+      "so_ngay_dieu_tri": "5"
+    },
+    "chuyen_khoa": null,
+    "chuyen_vien": null,
+    "ra_vien": "14 Giờ 35 ngày 13/08/2025",
+    "loai_ra_vien": "Ra viện",
+    "tong_so_ngay_dieu_tri": "5"
+  },
+  "chan_doan": {
+    "kkb_cap_cuu": "TD Nhiễm khuẩn tiêu hoá, phì đại TTL (K52.8)",
+    "khi_vao_khoa_dieu_tri": "TD Nhiễm khuẩn tiêu hoá, phì đại TTL (K52.8)",
+    "thu_thuat": null,
+    "phau_thuat": null,
+    "tai_bien": null,
+    "bien_chung": null,
+    "ra_vien_benh_chinh": "Nhiễm khuẩn tiêu hóa (A04.2)",
+    "ra_vien_benh_kem_theo": "Viêm đại tràng - Viêm dạ dày HP âm tính - Trào ngược dạ\ndày thực quản",
+    "ra_vien_benh_kem_theo_khac": null
+  },
+  "tinh_trang_ra_vien": {
+    "ket_qua_dieu_tri": "Đỡ, giảm",
+    "giai_phau_benh": null,
+    "tinh_hinh_tu_vong": null,
+    "giam_doc_benh_vien": null,
+    "truong_khoa": "Bùi Mạnh Cường"
+  },
+  "benh_an": {
+    "ly_do_vao_vien": null,
+    "vao_ngay_thu": null,
+    "hoi_benh": {
+      "qua_trinh_benh_ly": null,
+      "tien_su_ban_than": null,
+      "tien_su_gia_dinh": null
+    },
+    "kham_benh": {
+      "toan_than": null,
+      "mach": null,
+      "nhiet_do": null,
+      "huyet_ap": null,
+      "nhip_tho": null,
+      "can_nang": null,
+      "chieu_cao": null,
+      "bmi": null,
+      "cac_co_quan": {
+        "tuan_hoan": null,
+        "ho_hap": null,
+        "tieu_hoa": null,
+        "than_tiet_nieu_sinh_duc": null,
+        "than_kinh": null,
+        "co_xuong_khop": null,
+        "tai_mui_hong": null,
+        "rang_ham_mat": null,
+        "mat": null,
+        "noi_tiet_dinh_duong_va_cac_benh_ly_khac": null
+      },
+      "cac_xet_nghiem_can_lam_sang_can_lam": null,
+      "ngay_xet_nghiem": null,
+      "tom_tat_benh_an": null
+    },
+    "chan_doan_khi_vao_khoa": {
+      "benh_chinh": null,
+      "benh_kem_theo": null,
+      "phan_biet": null
+    },
+    "tien_luong": null,
+    "huong_dieu_tri": null,
+    "bac_si_lam_benh_an": {
+      "ho_ten": null,
+      "nguoi_ky": null,
+      "chuc_danh": null
+    }
+  },
+  "tong_ket_benh_an": {
+    "qua_trinh_benh_ly_va_dien_bien_lam_sang": "- Tiền sử: Khỏe mạnh\n- Bệnh sử: Cách vào viện khoảng 03 ngày bệnh nhân ở nhà xuất hiện đau bụng vùng thượng vị tăng dần kèm theo đi\nngoài phân lỏng nhiều lần, sốt cao 39 độ C dùng thuốc không đỡ -> vào viện",
+    "tinh_trang_luc_vao_khoa": "Bệnh nhân tỉnh, G 15 điểm\nThở khí phòng\nKhó thở nhẹ\nDa vàng nhẹ, củng mạc mắt vàng\nNiêm mạc hồng nhạt\nKhông phù\nXuất huyết rải rác dưới da\nHội chứng nhiễm trùng (+/-)\nĐau bụng vùng thượng vị và quanh rốn\nĐau quặn thành từng cơn vas=3-4 điểm\nĐại tiện phân lỏng nhiều lần\nTim nhịp đều rõ\nPhổi thông khí giảm 2 đáy\nBụng mềm không chướng\nẤn tức vùng thượng vị",
+    "tom_tat_ket_qua_xet_nghiem_can_lam_sang": "Nội soi đại tràng, trực tràng gây mê (TRĨ NỘI ĐỘ I.\nVIÊM ĐẠI TRÀNG); Chụp cắt lớp vi tính tầng trên ổ bụng thường quy (gồm: chụp Cắt lớp vi tính gan-mật, tụy, lách,\ndạ dày-tá tràng.v.v.) (từ 1-32 dãy) (không thuốc cản quang) (đại tràng)\n (Hình ảnh dày thành đại tràng lên và đại tràng góc gan.\n); Nội soi tai mũi họng (Viêm họng mạn tính - HC trào ngược DD-TQ\nMào vách ngăn mũi P); Nội soi thực quản, dạ dày, tá tràng gây mê  (VIÊM DẠ DÀY.); Siêu âm ổ bung (gan mật, tụy,\nlách, thận, bàng quang)\n (Kết luận: Hình ảnh phì đại TLT, dày thành quai ruột); Siêu âm tuyến giáp\n (Kết luận: Hình ảnh nang tuyến giáp); Xét nghiệm vi khuẩn HP bằng hơi thở (Âm tính (DPM=0006))",
+    "phuong_phap_dieu_tri": "Nội khoa",
+    "tinh_trang_nguoi_benh_ra_vien": "Tạm ổn định",
+    "huong_dieu_tri_va_cac_che_do_tiep_theo": "Cho ra viện và điều trị tiếp theo đơn",
+    "ho_so_phim_anh": {
+      "x_quang": "2",
+      "ct_scanner": "2",
+      "sieu_am": "4",
+      "xet_nghiem": "18",
+      "khac": "29",
+      "toan_bo_ho_so": "55"
+    },
+    "ban_giao_ho_so": {
+      "nguoi_giao_ho_so": "HHTH.ĐD. - Nguyễn Thị Tiện",
+      "nguoi_nhan_ho_so": " - KHTH-Lê Tuyết Chinh",
+      "bac_si_dieu_tri": "BSCKII - Bùi Mạnh Cường",
+      "ngay_ky": "Ngày 13 tháng 08 năm 2025",
+      "nguoi_ky": "Bùi Mạnh Cường",
+      "chuc_danh": "BS.CKII"
+    }
+  }
+}
